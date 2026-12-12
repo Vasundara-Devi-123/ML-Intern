@@ -1,0 +1,13 @@
+Python is a popular programming language.
+It is used in web development, automation,
+data science, and artificial intelligence.
+
+Machine learning is a branch of artificial
+intelligence. It allows computers to learn
+patterns from data.
+
+Pandas is a Python library used for data
+analysis and data manipulation.
+
+NumPy is used for numerical computing
+and working with arrays.
